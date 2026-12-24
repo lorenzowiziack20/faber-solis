@@ -2,7 +2,7 @@
 
 <p align="center"><b>O sol morreu. Forje outro a marteladas.</b></p>
 
-<p align="center"><a href="https://github.com/lorenzowiziack20/faber-solis/releases/latest"><b>Baixar para Android</b></a></p>
+<p align="center"><a href="https://lorenzowiziack.itch.io/faber-solis"><b>Jogar no navegador</b></a> &nbsp;•&nbsp; <a href="https://github.com/lorenzowiziack20/faber-solis/releases/latest"><b>Baixar para Android</b></a> &nbsp;•&nbsp; <a href="https://youtu.be/RGjCknptMOc"><b>Ver o trailer</b></a></p>
 
 Sem o sol, o mundo não existe. Você é o último ferreiro. Bata no Coração, invoque criaturas estranhas e tente acender um sol novo. Ele vai falhar. Cada sol que falha deixa poder para o próximo.
 
@@ -12,7 +12,9 @@ Sem o sol, o mundo não existe. Você é o último ferreiro. Bata no Coração, 
 - Martelos, amuletos e armaduras para forjar
 - Umas 14 horas de jogo até o final
 
-**Grátis de verdade.** Sem anúncios, sem compras e sem cadastro. O jogo funciona sem internet e não pede nenhuma permissão.
+**Grátis de verdade.** Sem anúncios, sem compras e sem cadastro. O app de Android funciona sem internet e não pede nenhuma permissão.
+
+<p align="center"><a href="https://youtu.be/RGjCknptMOc"><img src="itch/trailer-capa.png" alt="Ver o trailer no YouTube" width="720"></a></p>
 
 | | |
 |---|---|
