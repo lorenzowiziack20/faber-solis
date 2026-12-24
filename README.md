@@ -12,7 +12,7 @@ Sem o sol, o mundo não existe. Você é o último ferreiro. Bata no Coração, 
 - Martelos, amuletos e armaduras para forjar
 - Umas 14 horas de jogo até o final
 
-**Grátis de verdade.** Sem anúncios, sem compras e sem cadastro. O app de Android funciona sem internet e não pede nenhuma permissão.
+**Grátis de verdade.** Sem anúncios, sem compras e sem cadastro. O app de Android funciona sem internet. A única permissão dele é a de vibrar, para avisar quando algo chega, e dá para desligar em Ajustes.
 
 <p align="center"><a href="https://youtu.be/RGjCknptMOc"><img src="itch/trailer-capa.png" alt="Ver o trailer no YouTube" width="720"></a></p>
 
